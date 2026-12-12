@@ -4,9 +4,24 @@
 
 它是一套工作方法和文档模板，不是可直接运行的网站，也不会替你自动购买云服务或自动上线。
 
-版本 `v1.3.0` 新增智能启动：仅调用 Skill 或含糊说“继续/下一步”时先只读分析可访问的项目，报告开发阶段、证据、实际进度及下一步；没有明确执行授权则先询问。另将适用的 SEO/GEO 要求提前到需求、MVP 与架构阶段。
+## v1.4.0 更新了什么
 
-`v1.2.0` 已有的自动化 CI、静态场景测试集、英文快速入门和开源协作指南均保留。英文调用名和 Skill 路径保持不变；历史版本不覆盖。
+**只装这一个 Skill 就可以开始。** 这次更新让它根据你遇到的问题决定要不要推荐其他工具。原来的调用名和项目文档继续可用。
+
+| 你遇到的情况 | 现在会怎么做 |
+| --- | --- |
+| 换电脑，想知道项目能不能接着做 | 先查能看到的项目资料，分清运行项目必需的环境和可选的辅助技能。已有等效工具就沿用 |
+| 只把一句“存储”改成“保存” | 按已确认的范围检查修改结果，跳过整套产品访谈和计划文件 |
+| 几个对话之间经常漏掉待办 | 先看项目已有记录。确有收益才推荐合适的技能，同时给出不安装的做法 |
+| 上次修完还是不行 | 暂停猜测，核对复现条件和已有证据，再选择排查方法 |
+
+在打开项目的 Codex 对话里试试这句。
+
+```text
+$product-development-coach 我刚换了电脑。先看看项目做到哪了，下一步做什么？先不安装，也不改文件。
+```
+
+[看完整更新说明](docs/RELEASE_NOTES_v1.4.0.md) · [查看可选技能的选择依据](skills/product-development-coach/references/skill-routing.md) · [版本记录](CHANGELOG.md)
 
 ## 只调用 Skill，也能知道下一步
 
@@ -39,17 +54,17 @@
 在支持 Skill Installer 的 Codex 聊天中发送以下指令（这是聊天指令，不是终端命令）：
 
 ```text
-$skill-installer install https://github.com/LY134774/ai-product-development-skill/tree/v1.3.0/skills/product-development-coach
+$skill-installer install https://github.com/LY134774/ai-product-development-skill/tree/v1.4.0/skills/product-development-coach
 ```
 
 也可以请 Codex：“从上面的 GitHub 地址安装 product-development-coach”。安装前先审阅文件。无需配置第三方 API、MCP 或密钥。具体发现位置以 [OpenAI 官方说明](https://learn.chatgpt.com/docs/build-skills) 为准。
 
-以上地址固定安装 `v1.3.0`。需要后续开发内容时可选择 `main`；主分支会继续变化。历史版本 `v1.2.0`、`v1.1.0` 和 `v1.0.0` 保留不变。
+以上地址固定安装 `v1.4.0`。需要后续开发内容时可选择 `main`；主分支会继续变化。历史版本 `v1.3.0`、`v1.2.0`、`v1.1.0` 和 `v1.0.0` 保留不变。
 
 已安装 Git 的用户可以在一个尚不存在的目标目录下载本版：
 
 ```bash
-git clone --branch v1.3.0 --depth 1 https://github.com/LY134774/ai-product-development-skill.git
+git clone --branch v1.4.0 --depth 1 https://github.com/LY134774/ai-product-development-skill.git
 ```
 
 然后把 `skills/product-development-coach` 整个文件夹放到宿主支持的 skills 目录。例如 Codex 当前支持用户级 `~/.agents/skills/` 和项目级 `.agents/skills/`。目标同名文件夹已经存在时先比较，不能直接覆盖。此命令只下载，不自动安装。未出现时按宿主说明刷新或重启。
@@ -95,4 +110,4 @@ python -B scripts/test_validate.py
 
 ## 语言与许可
 
-v1.3.0 以中文为主，提供 [English quick start](README.en.md)；详细参考指南仍以中文为准。按 [MIT](LICENSE) 许可开源；可复制的 Skill 文件夹内也包含许可证。
+v1.4.0 以中文为主，提供 [English quick start](README.en.md)；详细参考指南仍以中文为准。按 [MIT](LICENSE) 许可开源；可复制的 Skill 文件夹内也包含许可证。

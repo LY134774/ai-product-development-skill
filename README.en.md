@@ -2,20 +2,24 @@
 
 [简体中文](README.md) · English
 
-**Skill:** `product-development-coach`  
-**Release:** v1.3.0  
+**Skill:** `product-development-coach`
+**Release:** v1.4.0
 **License:** MIT
 
 An Agent Skill for solo builders and small teams. It guides product discovery, MVP scope, architecture decisions, incremental implementation, project handoffs, SEO/GEO, analytics, deployment, API abuse protection, payment security, release audits, and post-launch operations.
 
 The Skill provides **instructions, checklists and reusable Markdown templates**. It is not a ready-to-run SaaS application. It does not automatically buy services, publish content, change production configurations or charge real cards.
 
+## New in v1.4.0
+
+Small edits skip full planning. When resuming on a new machine, the coach separates required project tooling from optional skills. It reuses existing capabilities first and explains how to continue without installing anything extra. See the [release notes in Chinese](docs/RELEASE_NOTES_v1.4.0.md).
+
 ## Install in Codex
 
 In a Codex conversation that supports the Skill Installer, send:
 
 ```text
-$skill-installer install https://github.com/LY134774/ai-product-development-skill/tree/v1.3.0/skills/product-development-coach
+$skill-installer install https://github.com/LY134774/ai-product-development-skill/tree/v1.4.0/skills/product-development-coach
 ```
 
 This is a **chat instruction**, not a shell command. Alternatively, clone the repository and copy the entire `skills/product-development-coach` folder into a supported personal or project Skills directory. Review existing installations before overwriting.

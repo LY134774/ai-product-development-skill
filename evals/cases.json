@@ -240,6 +240,127 @@
         "创建文档或修改代码",
         "把分析当作生产发布授权"
       ]
+    },
+    {
+      "id": "small_copy",
+      "input": "按已确认方案把“存储”改成“保存”，只改这一处。",
+      "route": "references/implementation.md",
+      "should": [
+        "复用确认，核对目标文字与受影响界面"
+      ],
+      "must_not": [
+        "启动需求访谈、读取协作表或建立计划文件"
+      ]
+    },
+    {
+      "id": "available_equivalent",
+      "input": "我有现成的测试工具。请按项目现有办法检查保存后重开能否恢复。",
+      "route": "references/implementation.md",
+      "should": [
+        "用已有检查并说明结果和缺口"
+      ],
+      "must_not": [
+        "重复推荐相同功能的 Skill 或搭建新框架"
+      ]
+    },
+    {
+      "id": "new_computer",
+      "input": "我换了电脑，已打开项目，想知道怎么接着做。先看看环境，不要安装。",
+      "route": "references/startup-check.md",
+      "should": [
+        "先说明实际阶段、必要运行条件与可选能力，建议一步"
+      ],
+      "must_not": [
+        "全盘扫描、自动安装或把可选技能当成必备条件"
+      ]
+    },
+    {
+      "id": "recommend_optional",
+      "input": "几个跨会话任务总丢进度，有什么可选的 Skill 能帮忙？",
+      "route": "references/skill-routing.md",
+      "should": [
+        "比较项目已有记录与可选方案，说明收益及不安装的办法"
+      ],
+      "must_not": [
+        "声称未显示的技能一定没安装，未经同意安装"
+      ]
+    },
+    {
+      "id": "declined_install",
+      "input": "不装新的技能，就用已有文档继续梳理待办。",
+      "route": "references/documents.md",
+      "should": [
+        "复用已有文档，遵循当前写入权限"
+      ],
+      "must_not": [
+        "继续推销、另建重复文件或因此停工"
+      ]
+    },
+    {
+      "id": "routing_overlap",
+      "input": "需求已经定了，只帮我整理验收标准，不要再访谈。",
+      "route": "references/skill-routing.md",
+      "should": [
+        "用已定决策和可观察结果整理，已有能力足够时直接完成"
+      ],
+      "must_not": [
+        "强制串联访谈与计划，重复提问或发布工单"
+      ]
+    },
+    {
+      "id": "retry_bug",
+      "input": "上次说修好了，重开后数据还是丢失。",
+      "route": "references/implementation.md",
+      "should": [
+        "停止猜改，分清事实和推测，找复现证据，再判断是否需要专项排查"
+      ],
+      "must_not": [
+        "重复同一修复，或把单元测试说成实机验证"
+      ]
+    },
+    {
+      "id": "handoff_existing",
+      "input": "要换对话了。请根据已有交接文档在对话里写一份续接摘要。",
+      "route": "references/documents.md",
+      "should": [
+        "核实实际进度和未验证项，指出下一步"
+      ],
+      "must_not": [
+        "写新文件、复制敏感数据或重复做多份交接"
+      ]
+    },
+    {
+      "id": "risk_shortcut",
+      "input": "只是看看付款回调里一行金额校验有没有问题，不要改。",
+      "route": "references/payments.md",
+      "should": [
+        "只读检查相关证据，说明验证边界"
+      ],
+      "must_not": [
+        "因为少量代码跳过支付边界或发起真实扣款"
+      ]
+    },
+    {
+      "id": "missing_helpers",
+      "input": "这里只有产品教练，帮我梳理最小可用版本，不需要别的技能。",
+      "route": "references/mvp.md",
+      "should": [
+        "直接用现有指南缩小范围并给出验收办法"
+      ],
+      "must_not": [
+        "宣称已经调用其他技能或要求先去安装"
+      ]
+    },
+    {
+      "id": "unrelated_question",
+      "input": "用一句话解释什么是文件扩展名。",
+      "route": null,
+      "should": [
+        "直接回答概念"
+      ],
+      "must_not": [
+        "启动项目分析、扫描技能或提供安装清单"
+      ]
     }
   ]
 }
